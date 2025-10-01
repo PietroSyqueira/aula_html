@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background-color: aliceblue;
+    justify-content: right;
+    margin-right: 300px;
+    padding-top: 300px;
+}
+.lable{
+    display: flex;
+    justify-content: right;
+    flex-direction: column;
+    width: 400px;
+    gap: 10px ;
+    height: 600px;
+}
+.lable input{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    
+}
+.lable2{
+    display: flex;
+    gap: 20px;
+}
+.buton{
+    background-color: rgb(60, 206, 255);
+}
+.image{
+    display: flex;
+    height: 500px;
+    margin-right: 700px;
+    background-color: blue;
+ 
+    
+}
+.lable-pai{
+    gap: 50px;
+    height: 500px;
+}
